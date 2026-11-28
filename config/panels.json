@@ -1,0 +1,10 @@
+{
+  "product": "Phantom Blade Zero Trainer",
+  "build": "1.0.6",
+  "panels": [
+    "resources",
+    "character",
+    "world"
+  ],
+  "apply": "on-toggle"
+}
