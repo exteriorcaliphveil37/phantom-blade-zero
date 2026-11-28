@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Phantom Blade Zero Trainer",
+  "vendor": "S-GAME Studio",
+  "build": "1.0.6",
+  "archive": {
+    "name": "PBZ_trainer_1.0.6.exe",
+    "size": "38 mb",
+    "password": "E27NoMrMoc",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
